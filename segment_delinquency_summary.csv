@@ -1,0 +1,15 @@
+Segment,Category,Total_Customers,Delinquent_Customers,Delinquency_Rate
+Employment_Status,employed,240,39,16.25
+Employment_Status,retired,87,10,11.494252873563218
+Employment_Status,self-employed,80,13,16.25
+Employment_Status,unemployed,93,18,19.35483870967742
+Credit_Card_Type,business,108,23,21.296296296296298
+Credit_Card_Type,gold,118,17,14.40677966101695
+Credit_Card_Type,platinum,76,9,11.842105263157894
+Credit_Card_Type,standard,86,11,12.790697674418606
+Credit_Card_Type,student,112,20,17.857142857142858
+Location,chicago,103,15,14.563106796116504
+Location,houston,95,16,16.842105263157894
+Location,los angeles,107,21,19.626168224299064
+Location,new york,92,11,11.956521739130435
+Location,phoenix,103,17,16.50485436893204
